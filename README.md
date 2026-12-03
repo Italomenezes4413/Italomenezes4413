@@ -1,21 +1,21 @@
-<h1 align="center">Olá, eu sou o Ítalo 👋</h1>
+<h1 align="center">Hi, I'm Ítalo 👋</h1>
 
 <p align="center">
-  Desenvolvedor <b>Python</b> especializado em <b>integração de sistemas, APIs e automação</b>.<br/>
-  Conecto ERPs, e-commerce e bancos de dados para que os processos rodem sozinhos.
+  <b>Python</b> developer specialized in <b>systems integration, APIs and automation</b>.<br/>
+  I connect ERPs, e-commerce platforms and databases so business processes run on their own.
 </p>
 
 ---
 
-## 💼 No que eu trabalho
+## 💼 What I work on
 
-- 🔌 **Integração de sistemas**: ERP ↔ e-commerce, sincronização de estoque, preços e catálogo de produtos
-- 🧩 **APIs e serviços web** em Python (Flask) e JavaScript
-- 🤖 **Automação de processos**: rotinas de backup, importação de dados, monitoramento de servidores
-- 🗄️ **Bancos de dados**: SQL / T-SQL, conexões via ODBC
-- 🌐 **Portais web internos** para controle, acompanhamento e cadastro
+- 🔌 **Systems integration**: ERP ↔ e-commerce, stock, price and product catalog synchronization
+- 🧩 **APIs and web services** in Python (Flask) and JavaScript
+- 🤖 **Process automation**: automated backups, data imports, server monitoring
+- 🗄️ **Databases**: SQL / T-SQL, ODBC connections
+- 🌐 **Internal web portals** for control, tracking and data entry
 
-## 🛠️ Stack
+## 🛠️ Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -26,23 +26,23 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## 📌 Projetos públicos
+## 📌 Public projects
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Tech |
 | --- | --- | --- |
-| [**sqlPlugix**](https://github.com/Italomenezes4413/sqlPlugix) | Biblioteca dedicada à plataforma Plugix ® | `Python` |
-| [**sqlDriverODBC**](https://github.com/Italomenezes4413/sqlDriverODBC) | Conexão com bancos SQL via ODBC | `Python` · `ODBC` |
+| [**sqlPlugix**](https://github.com/Italomenezes4413/sqlPlugix) | Library dedicated to the Plugix ® platform | `Python` |
+| [**sqlDriverODBC**](https://github.com/Italomenezes4413/sqlDriverODBC) | SQL database connection via ODBC | `Python` · `ODBC` |
 
-> A maior parte do meu código é de projetos corporativos em repositórios privados.
+> Most of my code lives in private repositories from corporate projects.
 
-## 🎯 Foco atual
+## 🎯 Current focus
 
-- 🔭 Evoluindo o **sqlPlugix**
-- 💬 Me pergunte sobre Python, integração de sistemas e automação
+- 🔭 Improving **sqlPlugix**
+- 💬 Ask me about Python, systems integration and automation
 
-## 📊 GitHub
+## 📊 GitHub stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Italomenezes4413&show_icons=true&hide_border=true&count_private=true" alt="Stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Italomenezes4413&layout=compact&hide_border=true" alt="Linguagens"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Italomenezes4413&layout=compact&hide_border=true" alt="Top languages"/>
 </p>
